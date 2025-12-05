@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+.ant-table {
+  border-radius: 12px !important;
+}
+
+.ant-table-thead>tr>th {
+  background: #f9fafb !important;
+  font-weight: 600 !important;
+  color: #374151 !important;
+}
+
+.ant-table-tbody>tr>td {
+  font-size: 14px;
+  color: #aa140f;
+}
+
+.ant-dropdown {
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+}
+body {
+  background: #EEEEEE;
+}
