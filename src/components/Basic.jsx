@@ -3,9 +3,6 @@ import Header from './Header.jsx'
 import Commands from './Commands.jsx'
 import CountryItem from './CountryItem.jsx'
 import {countries} from './Data/Countries.jsx'
-import { Data as DataGermany } from './Data/DataGermany.jsx'
-import { Data as DataSpain } from './Data/DataSpain.jsx'
-import { Data as DataEngland } from './Data/DataEngland.jsx'
 import {getTeams} from '../api/Teams.jsx'
 
 
@@ -50,9 +47,9 @@ export default function Basic() {
 }, []);
 
   const allLegues = [
-    {title: "Германия", data: DataGermany, subtitle: "Бундеслига", flag: "/germanyflag.png"},
-    {title:"Испания", data: DataSpain, subtitle:"Премьера", flag: "/spainflag.png"},
-    {title:"Англия", data: DataEngland, subtitle:"Кубок Премьер-лиги", flag: "/englandflag.png"},
+    {title: "Германия",  subtitle: "Бундеслига", flag: "/germanyflag.png"},
+    {title:"Испания",  subtitle:"Премьера", flag: "/spainflag.png"},
+    {title:"Англия",  subtitle:"Кубок Премьер-лиги", flag: "/englandflag.png"},
   ]
   
   return (

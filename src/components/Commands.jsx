@@ -15,7 +15,7 @@ import {
 import ruRU from 'antd/locale/ru_RU';
 import { ConfigProvider } from 'antd';
 import { Table } from 'antd';
-// import {matchesDataSource} from './Data/Matches';
+
 import {columns} from './Data/Columns';
 import {columnsPlayer} from './Data/ColumnsPlayer';
 import {getMatches} from '../api/Matches.jsx'
